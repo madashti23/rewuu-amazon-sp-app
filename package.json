@@ -1,0 +1,17 @@
+{
+  "name": "rewuu-amazon-sp-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rewuu Feedback Forms - Amazon Selling Partner API app. AI customer feedback software.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/"
+  },
+  "license": "MIT",
+  "author": "Rewuu",
+  "homepage": "https://rewuu.com"
+}
