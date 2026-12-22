@@ -1,0 +1,22 @@
+# Cloudflare Worker configuration for Rewuu Feedback Forms - Amazon SP-API app.
+# Free plan: one KV namespace, zero paid features, zero dependencies.
+
+name = "rewuu-amazon-sp-app"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+SPAPI_REGION = "na"
+SPAPI_MARKETPLACE_IDS = "ATVPDKIKX0DER"
+SPAPI_DRAFT = "1"
+SPAPI_SANDBOX = "0"
+SPAPI_REDIRECT_URI = "https://rewuu-amazon-sp-app.madashti23.workers.dev/oauth/callback"
+SPAPI_APP_ID = "amzn1.sp.solution.46388f8d-d85d-4b4c-b730-1d8eda818ea3"
+# Secrets (set with `npx wrangler secret put <NAME>`, never commit):
+#   LWA_CLIENT_SECRET   LWA client secret
+#   REWUU_DIRECT_REQUEST_TOKEN  shared token for POST /rewuu/link-ready (optional)
+
+[[kv_namespaces]]
+binding = "SPAPI_KV"
+id = "734bc73191384e369dc631d6fbe70acf"
